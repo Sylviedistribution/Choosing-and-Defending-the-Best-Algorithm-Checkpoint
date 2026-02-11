@@ -99,7 +99,7 @@ Tasks with identical start or end times → Correct behavior
 
 The greedy algorithm consistently produces correct and stable results.
 
-## 🏆 Final Recommendation
+## 🏆 Recommendation
 
 For a real-time delivery platform backend, the greedy algorithm is the only viable choice.
 
@@ -121,11 +121,12 @@ Validation & testing of algorithm correctness
 
 Very small datasets (< 20 tasks)
 
-📁 Project Structure
-.
+## 📁 Project Structure
+```js .
 ├── index.js
 ├── README.md
-🚀 Conclusion
+```
+## 🚀 Conclusion
 
 The greedy algorithm is clearly superior for real-world, high-performance backend systems.
 It ensures maximum throughput, low latency, and predictable scalability, which are critical requirements for delivery platforms.
